@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+console.log(process.env.MONGO_URI);
 const connectDb = async () => {
     const url = process.env.MONGO_URI;
     if (!url) {

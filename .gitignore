@@ -1,5 +1,10 @@
 backend/user/node_modules/
 backend/user/.env
-
+backend/mail/node_modules
+backend/user/.env
+backend/chat/node_modules
+backend/chat/.env
 
 backend/user/dist/
+backend/mail/dist/
+backend/cahr/dist/
