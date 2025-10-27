@@ -7,4 +7,4 @@ backend/chat/.env
 
 backend/user/dist/
 backend/mail/dist/
-backend/cahr/dist/
+backend/chat/dist/

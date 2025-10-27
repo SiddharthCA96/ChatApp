@@ -17,7 +17,7 @@ redisClient.connect()
   .catch((error) => console.error("❌ Redis connection error:", error));
 
 const app =express();
-
+app.use(express.json());
 
 //router 
 app.use("api/v1",userRouter);
